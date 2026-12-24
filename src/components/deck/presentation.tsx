@@ -172,7 +172,7 @@ export function Presentation() {
         }}
       >
         <p className="sr-only" aria-live="polite">
-          Slide {index + 1} of {TOTAL}. {SLIDE_TITLES[index]}. {note.presenter}.
+          Slide {index + 1} of {TOTAL}. {SLIDE_TITLES[index]}.
         </p>
         <SlideView key={index} index={index} dir={dir} />
       </div>
@@ -207,7 +207,6 @@ export function Presentation() {
       <aside className={notesOpen ? "notes open" : "notes"} aria-hidden={!notesOpen} inert={!notesOpen}>
         <header className="notes-head">
           <div>
-            <p className="kicker">{note.presenter}</p>
             <h2>
               {String(index + 1).padStart(2, "0")} · {SLIDE_TITLES[index]}
             </h2>
@@ -220,8 +219,8 @@ export function Presentation() {
           ))}
           {note.cue ? <p className="cue">{note.cue}</p> : null}
           <p className="quiet">
-            About thirteen minutes together. Arrows or space move slides. N notes. F full screen. R
-            restart. Tap the timer to pause it.
+            About thirteen minutes. Arrows or space move slides. N notes. F full screen. R restart. Tap
+            the timer to pause it.
           </p>
         </div>
       </aside>

@@ -12,7 +12,6 @@ export const SLIDE_TITLES = [
 ] as const;
 
 export type Note = {
-  presenter: "Presenter 1" | "Presenter 2";
   minutes: string;
   paragraphs: string[];
   cue?: string;
@@ -20,10 +19,9 @@ export type Note = {
 
 export const NOTES: Note[] = [
   {
-    presenter: "Presenter 1",
     minutes: "1:10",
     paragraphs: [
-      "Good evening. I am Presenter One, and with me is Presenter Two.",
+      "Good evening.",
       "Before markets or margins, look at the road. That is a freight truck on a Pakistani highway — the kind of vehicle that keeps this country supplied. Food, fabric, spare parts, factory output. The economy moves on wheels like these.",
       "Loadshare 360 starts with one question. What if every truck could earn on its journey back?",
       "Too often, it cannot. It delivers the outbound load, turns around, and the trailer is empty. The diesel is not empty. The tolls are not empty. The driver's day is not empty. Only the revenue is.",
@@ -32,7 +30,6 @@ export const NOTES: Note[] = [
     ],
   },
   {
-    presenter: "Presenter 1",
     minutes: "1:20",
     paragraphs: [
       "Let me split the journey in two.",
@@ -44,7 +41,6 @@ export const NOTES: Note[] = [
     ],
   },
   {
-    presenter: "Presenter 1",
     minutes: "1:10",
     paragraphs: [
       "So we built the meeting point.",
@@ -56,7 +52,6 @@ export const NOTES: Note[] = [
     ],
   },
   {
-    presenter: "Presenter 1",
     minutes: "1:30",
     paragraphs: [
       "This is Returnload AI. I will label it plainly: what you are watching is a simulated platform concept. It is a demonstration of the logic, not a live dispatch from the motorway.",
@@ -67,22 +62,19 @@ export const NOTES: Note[] = [
     ],
   },
   {
-    presenter: "Presenter 1",
     minutes: "1:15",
-    cue: "Hand to Presenter 2.",
     paragraphs: [
       "Sharing is not only about the way back. It is also about the space inside a single departure.",
       "One truck. Three businesses. Business A needs about forty percent of the trailer. Business B, thirty-five. Business C, twenty-five. None of them, alone, may have justified the whole vehicle. Together, the trailer leaves full.",
       "Pay for the space you need. Not the entire truck.",
       "This only works with discipline. Cargo must be compatible in weight, dimensions, handling, and delivery schedule. We do not put conflicting goods in the same box to chase a higher fill rate. If the physics or the timing do not agree, the match is refused.",
-      "That is how sharing stays trustworthy. I will hand the second half to Presenter Two — how a shipment moves, how we earn, and why the numbers are a model, not a promise.",
+      "That is how sharing stays trustworthy. From here I will show how a shipment moves, how we earn, and why the numbers are a model, not a promise.",
     ],
   },
   {
-    presenter: "Presenter 2",
     minutes: "1:20",
     paragraphs: [
-      "Thank you. Forget the flowchart. A shipment on Loadshare is a journey with five beats, and the truck does not stop being useful at the end of it.",
+      "A shipment on Loadshare is a journey with five beats, and the truck does not stop being useful at the end of it.",
       "First, a business requests transportation. Where, when, how much, and how it must be handled.",
       "Second, the platform finds suitable trucks — including vehicles about to finish a job nearby.",
       "Third, the system matches compatible cargo. If another shipper can share the trailer safely, the load is built that way. If not, it stays a dedicated move.",
@@ -91,7 +83,6 @@ export const NOTES: Note[] = [
     ],
   },
   {
-    presenter: "Presenter 2",
     minutes: "1:15",
     paragraphs: [
       "Here is how Loadshare 360 earns, and how much metal we need to own. None.",
@@ -101,7 +92,6 @@ export const NOTES: Note[] = [
     ],
   },
   {
-    presenter: "Presenter 2",
     minutes: "1:30",
     paragraphs: [
       "Now the numbers. I will say this twice, because you should hold us to it. These are illustrative assumptions. They are not guaranteed results.",
@@ -112,7 +102,6 @@ export const NOTES: Note[] = [
     ],
   },
   {
-    presenter: "Presenter 2",
     minutes: "1:15",
     paragraphs: [
       "If the pilot works, the impact is concrete. Fewer avoidable empty journeys. Better use of truck capacity. More earning opportunities for transporters. Potentially lower transport costs, because a shared or return load spreads a trip that was going to happen anyway. More efficient logistics — fewer wasted kilometres for the same economy.",
@@ -123,7 +112,6 @@ export const NOTES: Note[] = [
     ],
   },
   {
-    presenter: "Presenter 2",
     minutes: "1:00",
     cue: "Stop. Invite questions.",
     paragraphs: [
@@ -131,7 +119,7 @@ export const NOTES: Note[] = [
       "Loadshare 360. Don't move empty. Move smart.",
       "One truck. Multiple opportunities. Smarter transportation.",
       "We are not building another trucking company. We are building a smarter way to move the world.",
-      "Thank you. We welcome your questions.",
+      "Thank you. I welcome your questions.",
     ],
   },
 ];
