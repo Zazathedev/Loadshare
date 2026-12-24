@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Loadshare 360",
+      "hasCanvas": false,
+      "bodyTextLen": 1161,
+      "bodyTextHash": "be31b5191152fc19b3035df3d13bddd43d5b6ace261bc86a04262b2b3870304e",
+      "bodyTextPrefix": "LOADSHARE 360 00:00 01/ 10 Slide 1 of 10. The hook. Presenter 1.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Loadshare 360",
+      "hasCanvas": false,
+      "bodyTextLen": 1161,
+      "bodyTextHash": "be31b5191152fc19b3035df3d13bddd43d5b6ace261bc86a04262b2b3870304e",
+      "bodyTextPrefix": "LOADSHARE 360 00:00 01/ 10 Slide 1 of 10. The hook. Presenter 1.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

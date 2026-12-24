@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Loadshare 360">
+  <rect width="32" height="32" rx="7" fill="#071422"/>
+  <rect x="4" y="10" width="14" height="12" rx="2" fill="#F4F7FB"/>
+  <path d="M10.5 10v12" stroke="#5EC8FF" stroke-width="1.6"/>
+  <path d="M20 16h7M23.4 12.3 27.3 16 23.4 19.7" fill="none" stroke="#3DFF8A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

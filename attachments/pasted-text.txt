@@ -1,0 +1,311 @@
+CREATE A CINEMATIC 10-SLIDE INTERACTIVE PRESENTATION
+
+Act as an award-winning presentation designer, creative director and startup pitch specialist.
+
+Create a visually spectacular, premium, interactive 10-slide presentation website for:
+
+LOADSHARE 360
+
+DON'T MOVE EMPTY. MOVE SMART.
+
+Competition: Punjab Colleges – Dream to Reality Business Idea Competition.
+
+The presentation must last 10–15 minutes.
+
+IMPORTANT: I want ONLY 10 presentation slides. No additional sections, no long scrolling website, no unnecessary pages and no separate dashboard.
+
+The website itself must behave like a cinematic presentation.
+
+DESIGN STYLE
+
+Create a world-class technology startup aesthetic.
+
+Colour palette:
+
+- Deep midnight navy.
+- Electric green.
+- White.
+- Subtle blue highlights.
+
+Use:
+
+- Cinematic truck photography.
+- Dramatic lighting.
+- Large typography.
+- Animated route lines.
+- Smooth transitions.
+- Creative data visualisations.
+- Beautiful infographic layouts.
+- Subtle 3D effects.
+- Professional motion graphics.
+
+Every slide must have a different visual composition.
+
+Do not repeat the same layout ten times.
+
+Use minimal text and communicate through powerful visuals.
+
+THE 10 SLIDES
+
+SLIDE 1 — THE HOOK
+
+Full-screen cinematic photograph of a massive freight truck travelling on a Pakistani highway.
+
+Display:
+
+LOADSHARE 360
+
+DON'T MOVE EMPTY. MOVE SMART.
+
+Below:
+
+"What if every truck could earn on its journey back?"
+
+Use a dramatic entrance animation for the company name.
+
+Make the opening unforgettable.
+
+SLIDE 2 — THE PROBLEM
+
+Create a split-screen visual.
+
+LEFT:
+A truck travelling from Karachi to Lahore carrying cargo.
+
+RIGHT:
+The same truck returning empty.
+
+Meanwhile, show another business in Lahore searching for transportation towards Karachi.
+
+Display three powerful statements:
+
+- Empty trucks waste earning opportunities.
+- Unused capacity increases transportation costs.
+- Businesses struggle to find suitable transport.
+
+Use animated route arrows to communicate the problem.
+
+SLIDE 3 — THE BIG IDEA
+
+Introduce LOADSHARE 360 as an intelligent freight-sharing network.
+
+Create an animated network connecting:
+
+BUSINESSES → LOADSHARE 360 → AVAILABLE TRUCKS
+
+Show how cargo demand and truck capacity are intelligently matched.
+
+Main statement:
+
+"WE DON'T NEED MORE TRUCKS. WE NEED SMARTER USE OF EXISTING TRUCKS."
+
+SLIDE 4 — RETURNLOAD AI
+
+Make this the most impressive slide.
+
+Create an animated map of Pakistan.
+
+Show a truck travelling Karachi → Lahore.
+
+After delivery, animate the AI scanning for return cargo.
+
+Display:
+
+SCANNING ROUTES...
+
+MATCHING AVAILABLE CARGO...
+
+CHECKING TRUCK CAPACITY...
+
+MATCH FOUND!
+
+Then animate the truck carrying another shipment towards Karachi.
+
+Highlight:
+
+"TURN EMPTY JOURNEYS INTO EARNING OPPORTUNITIES."
+
+Clearly label the demonstration as a simulated platform concept.
+
+SLIDE 5 — ONE TRUCK. THREE BUSINESSES.
+
+Create a beautiful 3D-style cargo truck visualisation.
+
+Show three businesses sharing one truck:
+
+- Business A: 40%
+- Business B: 35%
+- Business C: 25%
+
+Animate the cargo compartments filling up.
+
+Display:
+
+"PAY FOR THE SPACE YOU NEED. NOT THE ENTIRE TRUCK."
+
+Mention that cargo must be compatible in weight, dimensions, handling and delivery schedule.
+
+SLIDE 6 — HOW IT WORKS
+
+Use a visually exciting animated five-step journey:
+
+1. Business requests transportation.
+
+2. Platform finds suitable trucks.
+
+3. System matches compatible cargo.
+
+4. Transporter accepts the booking.
+
+5. Delivery is tracked and return cargo is identified.
+
+Show the entire process as a continuous animated journey.
+
+Do not use a boring traditional flowchart.
+
+SLIDE 7 — THE BUSINESS MODEL
+
+Create an elegant visual showing how LOADSHARE 360 earns money.
+
+Revenue streams:
+
+- Freight booking commission: 8–12%.
+- Shared-load coordination fees.
+- Fleet subscriptions.
+- Premium tracking.
+- Corporate logistics contracts.
+
+Show the proposed startup investment:
+
+PKR 35.5 LAKH.
+
+Explain that the company initially partners with existing truck owners instead of purchasing its own fleet.
+
+SLIDE 8 — THE NUMBERS
+
+Create an attractive financial presentation with animated numbers.
+
+Monthly illustrative assumptions:
+
+- 300 completed shipments.
+- Average freight value: PKR 100,000.
+- Total freight transaction value: PKR 30 million.
+- Commission revenue: PKR 3 million.
+- Other revenue: PKR 400,000.
+- Total company revenue: PKR 3.4 million.
+- Operating expenses: PKR 1.6 million.
+- Estimated operating profit: PKR 1.8 million.
+
+Use animated counters and a clean financial chart.
+
+Clearly distinguish freight transaction value from platform revenue.
+
+Label all numbers as illustrative assumptions, not guaranteed results.
+
+SLIDE 9 — IMPACT AND FUTURE
+
+Create a powerful visual of multiple trucks travelling across Pakistan.
+
+Show our intended impact:
+
+- Fewer avoidable empty journeys.
+- Better use of truck capacity.
+- More earning opportunities for transporters.
+- Potentially lower transport costs.
+- More efficient logistics.
+
+Show a three-stage expansion timeline:
+
+YEAR 1: Pilot operation.
+
+YEAR 2: Expand business and transporter network.
+
+YEAR 3: Build a wider national freight network.
+
+Make it ambitious but realistic.
+
+SLIDE 10 — THE GRAND FINALE
+
+Use a cinematic image of a fleet of freight trucks travelling on a highway at sunrise.
+
+Display:
+
+LOADSHARE 360
+
+DON'T MOVE EMPTY. MOVE SMART.
+
+"One Truck. Multiple Opportunities. Smarter Transportation."
+
+Then display:
+
+WE ARE NOT BUILDING ANOTHER TRUCKING COMPANY.
+
+WE ARE BUILDING A SMARTER WAY TO MOVE THE WORLD.
+
+THANK YOU.
+
+Finish with an elegant animated company logo.
+
+PRESENTATION WEBSITE FUNCTIONALITY
+
+The website must have exactly 10 slides.
+
+Implement:
+
+- Full-screen presentation.
+- Left and right arrow navigation.
+- Spacebar for next slide.
+- Previous and next buttons.
+- Smooth transitions.
+- Slide counter (01/10).
+- Animated progress bar.
+- Presentation timer.
+- Full-screen button.
+- Restart button.
+
+No scrolling between slides.
+
+Each slide should fit perfectly on a standard laptop or projector screen.
+
+SPEAKER NOTES
+
+Write a natural and persuasive speech for every slide.
+
+Total presentation duration: 10–15 minutes.
+
+Divide speaking responsibilities between two presenters.
+
+Presenter 1:
+Slides 1–5.
+
+Presenter 2:
+Slides 6–10.
+
+Include a strong opening, smooth transitions and memorable conclusion.
+
+TECHNICAL REQUIREMENTS
+
+Build a fully working website using HTML, CSS and JavaScript.
+
+No mandatory backend, API keys or paid services.
+
+Provide:
+
+- Complete source code.
+- All required assets.
+- Instructions to run locally.
+- Offline-compatible presentation after assets are downloaded.
+
+Test all navigation and animations.
+
+FINAL INSTRUCTION
+
+The presentation must feel like a cinematic startup launch, not a school assignment.
+
+Every slide should make the audience curious about what comes next.
+
+Use powerful visuals, minimal words, strong storytelling and professional animations.
+
+Do not create more than 10 slides.
+
+Actually build the complete working presentation, not just a design plan.
